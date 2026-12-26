@@ -1,4 +1,4 @@
-"""Write a demonstration workbook with fictional entries in the current directory."""
+"""演示数据。生成一份只含虚构样品的工作簿。"""
 from pathlib import Path
 from openpyxl import Workbook
 from openpyxl.styles import Font
@@ -7,6 +7,7 @@ def demo():
     book = Workbook()
     sheet = book.active
     sheet.title = "Samples"
+    book.properties.title = "LabelCut 演示数据"
     sheet.append(["序号", "品名", "规格", "批号", "生产日期", "有效期", "装量"])
     for i, (name, size) in enumerate([
         ("Cedar Sample", "10g"), ("Amber Sample", "20g"),
