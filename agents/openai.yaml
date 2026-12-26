@@ -1,0 +1,4 @@
+interface:
+  display_name: "LabelCut · A4 满版标签"
+  short_description: "根据 Excel 打样清单生成 A4 满版标签，每款四张，免裁纸边"
+  default_prompt: "用 $labelcut 把打样表做成 A4 满版标签，每款四张，PDF 放在表格旁边。"
